@@ -4,7 +4,7 @@ Games and developer tools with a little river-country character.
 
 [Projects](#project-docks) · [Activity](#river-log) · [About](#about)
 
-<img src="./assets/delta-dev.gif" width="100%" alt="Hello from the Delta. @facingshootingstar. A pixel-art laptop runs a terminal on a wooden sampan beside a lantern-lit Mekong Delta stilt house." />
+<img src="./assets/mien-tay.gif" width="100%" alt="Hello from the Delta. @facingshootingstar. An animated pixel-art sampan carries a laptop past a stilt house at dusk on the Mekong Delta." />
 
 ## Project docks
 
