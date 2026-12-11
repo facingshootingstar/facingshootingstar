@@ -31,7 +31,9 @@ Games and developer tools with a little river-country character.
 
 <a href="https://github.com/facingshootingstar#js-contribution-activity"><img src="./assets/river-calendar.png" width="100%" alt="Pixel-art calendar of this year's public GitHub contributions. Follow the link to view live activity." /></a>
 
-Refreshes every six hours from public GitHub data, including demo commits. [View live activity ↗](https://github.com/facingshootingstar#js-contribution-activity)
+Refreshes every six hours from public GitHub data. [View live activity ↗](https://github.com/facingshootingstar#js-contribution-activity)
+
+<sub>Some commits were created and backdated for visual effect.</sub>
 
 ### Latest featured commits
 
