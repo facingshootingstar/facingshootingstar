@@ -1,0 +1,42 @@
+name: Refresh contribution calendar
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contribution-calendar
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2025
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        with:
+          ref: main
+      - name: Render public contribution data
+        run: |
+          python -m pip install Pillow==11.3.0
+          python -B render_readme_calendar.py
+      - name: Publish the chart if it changed
+        run: |
+          git add -- assets/river-calendar.png
+          if git diff --cached --quiet; then
+            echo 'The contribution chart is already current.'
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh the public contribution calendar'
+          git pull --rebase origin main
+          git push origin HEAD:main

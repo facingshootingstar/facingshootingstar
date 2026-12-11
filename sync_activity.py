@@ -47,15 +47,18 @@ def get(url):
         return response.read().decode("utf-8")
 
 
-def contribution_days(through):
+def contribution_days(through, *, from_date=None):
+    start = from_date or (date.fromisoformat(through) - timedelta(days=364)).isoformat()
+    url = f"https://github.com/users/{OWNER}/contributions"
+    if from_date:
+        url += f"?from={start}&to={through}"
     parser = Calendar()
-    parser.feed(get(f"https://github.com/users/{OWNER}/contributions"))
-    start = (date.fromisoformat(through) - timedelta(days=364)).isoformat()
+    parser.feed(get(url))
     days = sorted(({"date": day, "level": level, "count": parser.tooltips[tooltip]}
                    for tooltip, (day, level) in parser.days.items() if start <= day <= through),
                   key=lambda entry: entry["date"])
-    if not days or days[-1]["date"] != through:
-        raise ValueError("GitHub did not return the requested snapshot end date.")
+    if not days or days[0]["date"] != start or days[-1]["date"] != through:
+        raise ValueError("GitHub did not return the requested calendar date range.")
     for earlier, later in zip(days, days[1:]):
         if date.fromisoformat(later["date"]) - date.fromisoformat(earlier["date"]) != timedelta(days=1):
             raise ValueError("GitHub returned a calendar with missing dates.")
