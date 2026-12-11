@@ -4,7 +4,7 @@ Games and developer tools with a little river-country character.
 
 [Projects](#project-docks) · [Activity](#river-log) · [About](#about)
 
-<img src="./docs/art/floating-market.webp" width="100%" alt="Pixel-art floating market in the Mekong Delta at dusk, with lanterns, wooden stilt houses, and a sampan carrying flowers and oranges." />
+<img src="./assets/delta-dev.gif" width="100%" alt="Animated 16-bit pixel art of a laptop running a terminal on a wooden sampan, moored beside a lantern-lit Mekong Delta stilt house." />
 
 ## Project docks
 
