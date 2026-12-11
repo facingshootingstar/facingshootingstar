@@ -1,6 +1,6 @@
 # Code from the Delta
 
-Games and developer tools with a little river-country character.
+I build booking platforms, Unity games, and reproducible machine learning experiments.
 
 [Projects](#project-docks) · [Activity](#river-log) · [About](#about)
 
@@ -11,16 +11,16 @@ Games and developer tools with a little river-country character.
 <table>
   <thead>
     <tr>
-      <th width="33%"><a href="https://github.com/facingshootingstar/fossil-vault">fossil-vault</a></th>
-      <th width="33%"><a href="https://github.com/facingshootingstar/PromptForge">PromptForge</a></th>
-      <th width="33%"><a href="https://github.com/facingshootingstar/CLIForge">CLIForge</a></th>
+      <th width="33%"><a href="https://github.com/facingshootingstar/Arena3">Arena3</a></th>
+      <th width="33%"><a href="https://github.com/facingshootingstar/flappy-boeing">Flappy Boeing</a></th>
+      <th width="33%"><a href="https://github.com/facingshootingstar/cross-dataset-crash-severity">Crash Severity Transfer</a></th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><a href="https://github.com/facingshootingstar/fossil-vault"><img src="./docs/art/fossil.png" width="296" alt="Explore fossil-vault" /></a><br>Excavate fossils in 3D and unlock site secrets by stakeholder quorum.</td>
-      <td valign="top"><a href="https://github.com/facingshootingstar/PromptForge"><img src="./docs/art/prompt.png" width="296" alt="Explore PromptForge" /></a><br>Test prompts and compare responses across AI models side by side.</td>
-      <td valign="top"><a href="https://github.com/facingshootingstar/CLIForge"><img src="./docs/art/terminal.png" width="296" alt="Explore CLIForge" /></a><br>Build Python CLIs with typed arguments and interactive prompts.</td>
+      <td valign="top"><a href="https://github.com/facingshootingstar/Arena3"><img src="./assets/project-arena3.png" width="296" alt="Pixel-art court representing Arena3" /></a><br><strong>Sports centre booking</strong><br>Check court availability, make reservations, and enrol in coached classes.<br><a href="https://arena3-self.vercel.app/">Live demo ↗</a></td>
+      <td valign="top"><a href="https://github.com/facingshootingstar/flappy-boeing"><img src="./assets/project-flappy-boeing.png" width="296" alt="Pixel-art aircraft representing Flappy Boeing" /></a><br><strong>Unity arcade flight game</strong><br>Scripted boss fights, pooled projectiles, and a custom in-game HUD.<br><a href="https://github.com/facingshootingstar/flappy-boeing/tree/main/Assets/Screenshots">Gameplay screenshots ↗</a></td>
+      <td valign="top"><a href="https://github.com/facingshootingstar/cross-dataset-crash-severity"><img src="./assets/project-crash-transfer.png" width="296" alt="Pixel-art roads and model chart representing Crash Severity Transfer" /></a><br><strong>Reproducible machine learning</strong><br>Tests whether crash severity models transfer across Great Britain, the US, and France.<br><a href="https://github.com/facingshootingstar/cross-dataset-crash-severity/blob/main/scripts/reproduce.sh">Reproduction pipeline ↗</a></td>
     </tr>
   </tbody>
 </table>
@@ -35,12 +35,6 @@ Refreshes every six hours from public GitHub data. [View live activity ↗](http
 
 <sub>Some commits were created and backdated for visual effect.</sub>
 
-### Latest featured commits
-
-- [fossil-vault · `475f95a`](https://github.com/facingshootingstar/fossil-vault/commit/475f95a1936d3961f0eb02903431efe7b60f6dd4) — October 22, 2026
-- [CLIForge · `9465af6`](https://github.com/facingshootingstar/CLIForge/commit/9465af6365d2133e92307a96ba2a0420a6029093) — May 1, 2026
-- [PromptForge · `5f07293`](https://github.com/facingshootingstar/PromptForge/commit/5f072932924e82c177e3792c594cb049b3697418) — May 1, 2026
-
 ## About
 
-I’m **facingshootingstar**. I build games and tools, from 3D worlds to the command line.
+I’m **facingshootingstar**. I work across full-stack development, game programming, and applied machine learning.
