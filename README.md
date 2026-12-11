@@ -29,9 +29,9 @@ Games and developer tools with a little river-country character.
 
 ## River log
 
-<a href="https://github.com/facingshootingstar#js-contribution-activity"><img src="./assets/river-calendar.png" width="100%" alt="Contribution calendar with 365 days of public GitHub activity through December 11, 2026. Follow the link to view the live calendar and activity." /></a>
+<a href="https://github.com/facingshootingstar#js-contribution-activity"><img src="./assets/river-calendar.png" width="100%" alt="Pixel-art calendar of this year's public GitHub contributions. Follow the link to view live activity." /></a>
 
-Public GitHub snapshot through December 11, 2026, including demo commits. [View live activity ↗](https://github.com/facingshootingstar#js-contribution-activity)
+Refreshes every six hours from public GitHub data, including demo commits. [View live activity ↗](https://github.com/facingshootingstar#js-contribution-activity)
 
 ### Latest featured commits
 
