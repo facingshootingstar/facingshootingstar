@@ -4,7 +4,7 @@ import math
 from pathlib import Path
 import random
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
 from render_site_art import lantern
 
@@ -12,6 +12,7 @@ from render_site_art import lantern
 WIDTH, HEIGHT = 320, 108
 FRAMES = 72
 ASSETS = Path(__file__).parent / "assets"
+FONTS = Path(r"C:\Windows\Fonts")
 
 
 def gradient(draw, top, bottom, stops):
@@ -104,7 +105,7 @@ def dock(draw, phase):
     draw.line((10, 67, 51, 67), fill="#c68c65", width=2)
     for x in (18, 34, 49):
         draw.line((x, 64, x, 75), fill="#322936", width=2)
-    lantern(draw, 47, 51)
+    lantern(draw, 7, 61)
 
 
 def workstation(draw, phase):
@@ -158,7 +159,25 @@ def workstation(draw, phase):
     line([(201, 68), (steam_x + 1, 66), (steam_x, 63)], "#cca3a0")
 
 
-def render(base, index):
+def greeting():
+    overlay = Image.new("RGBA", (WIDTH * 3, HEIGHT * 3))
+    draw = ImageDraw.Draw(overlay)
+    serif = ImageFont.truetype(str(FONTS / "palab.ttf"), 55)
+    mono = ImageFont.truetype(str(FONTS / "consola.ttf"), 19)
+    draw.line((49, 33, 75, 33), fill="#edb18e", width=2)
+    draw.polygon([(82, 33), (87, 29), (92, 33), (87, 37)], fill="#ffd290")
+    for baseline, text in [(88, "Hello from"), (139, "the Delta.")]:
+        draw.text((49, baseline + 3), text, font=serif, fill="#241930", anchor="ls")
+        draw.text((46, baseline), text, font=serif, fill="#ffedd3", anchor="ls")
+    draw.text((50, 165), "@facingshootingstar", font=mono, fill="#ffcb9f", stroke_width=1, stroke_fill="#3b2542", anchor="ls")
+    width, height = overlay.size
+    for x, y, dx, dy in [(14, 14, 1, 1), (width - 15, 14, -1, 1),
+                          (14, height - 15, 1, -1), (width - 15, height - 15, -1, -1)]:
+        draw.line([(x + dx * 14, y), (x, y), (x, y + dy * 14)], fill="#cb8f7c", width=2)
+    return overlay
+
+
+def render(base, overlay, index):
     phase = math.tau * index / FRAMES
     art = base.copy()
     draw = ImageDraw.Draw(art)
@@ -173,14 +192,17 @@ def render(base, index):
         for i in range(9):
             x = edge + direction * i * 2
             draw.line([(x, 107), (x + direction * (i % 4 + 2), 98 + i // 2)], fill="#1b4652", width=2)
-    return art.resize((WIDTH * 3, HEIGHT * 3), Image.Resampling.NEAREST)
+    art = art.resize(overlay.size, Image.Resampling.NEAREST)
+    art.paste(overlay, (0, 0), overlay)
+    return art
 
 
 def main():
     base = Image.new("RGB", (WIDTH, HEIGHT))
     skyline(base)
-    palette = render(base, 0).quantize(colors=192)
-    frames = [render(base, i).quantize(palette=palette, dither=Image.Dither.NONE) for i in range(FRAMES)]
+    overlay = greeting()
+    palette = render(base, overlay, 0).quantize(colors=192)
+    frames = [render(base, overlay, i).quantize(palette=palette, dither=Image.Dither.NONE) for i in range(FRAMES)]
     frames[0].save(ASSETS / "delta-dev.gif", save_all=True, append_images=frames[1:],
                    duration=100, loop=0, optimize=True, disposal=1)
 
