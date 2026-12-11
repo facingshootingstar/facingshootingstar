@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151227">
+  <meta name="description" content="Games, developer tools, and GitHub activity from facingshootingstar, presented as a pixel-art Mekong Delta riverfront.">
+  <title>Code from the Delta · facingshootingstar</title>
+  <link rel="icon" href="art/lantern.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="activity-data.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="identity" href="#top"><img src="art/lantern.png" width="34" height="34" alt=""><span>facingshootingstar</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#activity">Activity</a><a href="#about">About</a>
+      </nav>
+      <a class="external github" href="https://github.com/facingshootingstar">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="top" class="intro" aria-labelledby="intro-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="shell intro-content">
+        <p class="place"><span aria-hidden="true"></span> MEKONG DELTA</p>
+        <h1 id="intro-title">Code from<br><em>the Delta.</em></h1>
+        <p class="intro-copy">Games and developer tools with a little river-country character.</p>
+        <a class="primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+      </div>
+      <button class="motion" type="button" aria-pressed="false" hidden>Pause motion</button>
+    </section>
+
+    <section id="projects" class="section shell" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Project docks</h2>
+        <a class="external" href="https://github.com/facingshootingstar?tab=repositories">All repositories <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-grid">
+        <a class="project fossil" href="https://github.com/facingshootingstar/fossil-vault">
+          <div class="project-art"><img src="art/fossil.png" width="368" height="192" alt="" loading="lazy"><span class="category">3D game</span></div>
+          <div class="project-copy"><h3>fossil-vault</h3><p>Excavate fossils in 3D and unlock site secrets by stakeholder quorum.</p><span class="project-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project prompt" href="https://github.com/facingshootingstar/PromptForge">
+          <div class="project-art"><img src="art/prompt.png" width="368" height="192" alt="" loading="lazy"><span class="category">AI tools</span></div>
+          <div class="project-copy"><h3>PromptForge</h3><p>Test prompts and compare responses across AI models side by side.</p><span class="project-arrow" aria-hidden="true">↗</span></div>
+        </a>
+        <a class="project terminal" href="https://github.com/facingshootingstar/CLIForge">
+          <div class="project-art"><img src="art/terminal.png" width="368" height="192" alt="" loading="lazy"><span class="category">Python</span></div>
+          <div class="project-copy"><h3>CLIForge</h3><p>Build Python command-line tools with type-safe arguments and interactive prompts.</p><span class="project-arrow" aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="activity" class="section shell" aria-labelledby="activity-title">
+      <div class="section-head">
+        <h2 id="activity-title">River log</h2>
+        <a class="external" href="https://github.com/facingshootingstar#js-contribution-activity">Activity on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="log-panel">
+        <div class="log-head">
+          <div><h3>Contribution calendar</h3><p id="activity-note">Public GitHub calendar, including demo commits.</p></div>
+          <div class="calendar-total" id="calendar-total"></div>
+        </div>
+        <div id="chart-scroll" class="chart-scroll" aria-label="Contribution calendar" tabindex="0">
+          <div class="chart" id="chart"></div>
+        </div>
+        <div class="log-foot">
+          <p id="day-detail" aria-live="polite">Choose a tile to see that day’s activity.</p>
+          <div class="legend" aria-label="Contribution intensity, from less to more">Less <i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i> More</div>
+        </div>
+        <noscript><p class="log-fallback"><a href="https://github.com/facingshootingstar">View the calendar on GitHub</a>.</p></noscript>
+      </div>
+      <div class="recent-panel">
+        <h3>Latest featured commits</h3>
+        <ul id="recent-list"></ul>
+        <noscript><p><a href="https://github.com/facingshootingstar">Browse project activity on GitHub</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section id="about" class="about shell" aria-labelledby="about-title">
+      <img class="about-mark" src="art/lantern.png" width="100" height="100" alt="" loading="lazy">
+      <div><h2 id="about-title">About</h2><p>I’m <strong>facingshootingstar</strong>. I build games and tools, from 3D worlds to the command line.</p></div>
+      <a class="external" href="https://github.com/facingshootingstar">Find me on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner"><span>facingshootingstar</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+</body>
+</html>
